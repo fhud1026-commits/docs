@@ -1,0 +1,75 @@
+{
+  "projectType": "saas",
+  "projectName": "Hudson Transportation LLC",
+  "projectDescription": "A budget management app for Hudson Transportation LLC that tracks truck company expenses and income to help analysts monitor financial health.",
+  "theme": "almond",
+  "primaryColor": "#ef7025",
+  "lightColor": "#eec9bc",
+  "darkColor": "#4fa1ab",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "dashboard-overview"
+            ]
+          },
+          {
+            "group": "Managing Finances",
+            "pages": [
+              "finances/income",
+              "finances/expenses",
+              "finances/budget"
+            ]
+          },
+          {
+            "group": "Reports & Analysis",
+            "pages": [
+              "reports/profit-loss",
+              "reports/expense-breakdown",
+              "reports/export"
+            ]
+          },
+          {
+            "group": "Settings",
+            "pages": [
+              "settings/account",
+              "settings/categories",
+              "settings/trucks"
+            ]
+          },
+          {
+            "group": "Help",
+            "pages": [
+              "help/faq",
+              "help/troubleshooting"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Income tracking for trucking jobs and freight runs",
+    "Expense logging for fuel, maintenance, permits, and payroll",
+    "Budget planning and variance tracking",
+    "Profit & loss reporting by truck or time period",
+    "Expense category management",
+    "Fleet-level financial overview dashboard",
+    "Data export for accounting and tax purposes"
+  ],
+  "publicApiSurface": [
+    "Income entry creation and management",
+    "Expense entry creation and management",
+    "Budget creation and tracking",
+    "Report generation (P&L, expense breakdown)",
+    "Category management",
+    "Truck/asset management",
+    "Data export (CSV/PDF)"
+  ]
+}

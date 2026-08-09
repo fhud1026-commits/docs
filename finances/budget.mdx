@@ -1,0 +1,95 @@
+---
+title: "Set and Track Fleet Budgets for Any Time Period"
+sidebarTitle: "Budget"
+description: "Create monthly, quarterly, or annual budgets for your truck fleet. Monitor spending against targets and get alerts when you approach your budget limits."
+---
+
+Budgets help you set financial targets for your fleet and track how actual spending and income compare to those targets. Instead of discovering cost overruns at the end of a quarter, you can monitor your position in real time and make adjustments before they become problems. Whether you want to cap fuel spending, set a revenue goal for the month, or track every category across your entire fleet, the Budget section gives you the tools to manage your finances proactively.
+
+## Create a Budget
+
+<Steps>
+  <Step title="Open the Budget section">
+    Go to **Finances > Budget** in the left sidebar.
+  </Step>
+  <Step title="Start a new budget">
+    Click **New Budget** in the top-right corner of the page.
+  </Step>
+  <Step title="Select a period">
+    Choose the budget period that matches your planning cycle:
+
+    | Period | Description |
+    |---|---|
+    | **Monthly** | A budget covering a single calendar month |
+    | **Quarterly** | A budget spanning three months (e.g., Q1: Jan–Mar) |
+    | **Annual** | A full-year budget from January through December |
+
+    You can also set a **custom date range** by manually entering a start and end date.
+  </Step>
+  <Step title="Set the budget type">
+    Choose one or both of the following budget types:
+
+    - **Expense Budget** — Sets a maximum spending cap. Hudson Transportation will track your actual expenses against this ceiling and alert you as you approach the limit.
+    - **Income Target** — Sets a revenue goal. Your actual income entries are measured against this target so you can see how close you are to hitting your goal.
+  </Step>
+  <Step title="Enter budget amounts">
+    Enter a dollar amount for each expense category or income type you want to budget, or enter a single **overall budget amount** that applies across all categories combined. You can mix both approaches — set an overall cap and also add per-category limits for categories you want to watch more closely.
+  </Step>
+  <Step title="Assign the budget scope">
+    Optionally assign the budget to a **specific truck** to track that vehicle's finances in isolation, or leave the scope set to **Fleet-Wide** to cover all trucks under a single budget.
+  </Step>
+  <Step title="Save the budget">
+    Click **Save**. Your new budget appears in the Budget list and the Budget Overview panel begins populating with actuals as expenses and income are logged.
+  </Step>
+</Steps>
+
+## Budget Overview
+
+The **Budget Overview panel** is the central dashboard for monitoring your budget progress. It updates automatically as you log new income and expense entries.
+
+<CardGroup cols={2}>
+  <Card title="Total Budget vs. Actual" icon="chart-bar" href="/finances/budget">
+    A progress bar and side-by-side dollar amounts show your total budgeted amount alongside your actual spending or income to date for the selected period.
+  </Card>
+  <Card title="Per-Category Breakdown" icon="list" href="/finances/budget">
+    Each budget category displays its own progress indicator so you can see at a glance which categories are running over or under their individual targets.
+  </Card>
+  <Card title="Remaining Budget" icon="piggy-bank" href="/finances/budget">
+    The remaining amount shows how many dollars are left before you hit your spending cap, giving you a clear sense of how much room you have left in the period.
+  </Card>
+  <Card title="Variance" icon="arrow-right-arrow-left" href="/finances/budget">
+    The variance figure is the difference between your budgeted amount and your actual amount. A **positive variance** means you are under budget; a **negative variance** means you have exceeded it.
+  </Card>
+</CardGroup>
+
+## Budget Alerts
+
+Hudson Transportation can notify you automatically when your spending approaches or reaches a budget limit, so you never exceed a cap without warning.
+
+**80% threshold alert** — When your actual spending reaches 80% of your budgeted amount, you receive a notification in the app and, if configured, via email. This early warning gives you time to adjust spending before hitting the limit.
+
+**100% threshold alert** — When your spending equals or exceeds your full budget amount, a second notification is triggered. At this point, expenses are still recorded normally, but the budget displays a clear over-budget indicator.
+
+To configure alert thresholds and choose your preferred notification method:
+
+1. Go to **Settings > Account** in the left sidebar.
+2. Select the **Budget Alerts** tab.
+3. Adjust the threshold percentages, toggle email notifications on or off, and save your preferences.
+
+<Info>
+  Budget alerts apply per budget record. If you have separate budgets for different trucks or categories, each budget tracks its own alert thresholds independently.
+</Info>
+
+## Editing & Deleting Budgets
+
+**Edit a budget** — Click on any budget in the Budget list to open it, then click **Edit**. You can update the period, amounts, scope, or budget type and save your changes. Edits take effect immediately and the overview panel recalculates against your updated figures.
+
+**Delete a budget** — Open the budget, click **Delete**, and confirm the action. Deleting a budget removes the targets and overview data but does not affect any of the underlying income or expense entries that were logged during that period.
+
+<Note>
+  Budgets are period-specific. A new period requires a new budget — you can duplicate an existing budget to save time. Open any past budget and click **Duplicate**, then update the period dates and amounts as needed.
+</Note>
+
+<Tip>
+  Set separate budgets per truck to identify which vehicles are the most and least cost-efficient. Comparing per-truck variances over several months can reveal patterns that inform decisions about maintenance schedules, route assignments, or fleet upgrades.
+</Tip>
